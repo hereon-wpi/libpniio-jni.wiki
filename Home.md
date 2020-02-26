@@ -5,3 +5,7 @@ Generate header:
 Move generated header into cpp project:
 
 `mv hzg_wpn_nexus_libpniio_jni_LibpniioJni.h jni_cpp/src`
+
+Release without tests:
+
+`mvn -DskipTests -Darguments="-DskipTests" release:prepare release:perform`
