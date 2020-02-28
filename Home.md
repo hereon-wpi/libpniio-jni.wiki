@@ -9,3 +9,9 @@ Move generated header into cpp project:
 Release without tests:
 
 `mvn -DskipTests -Darguments="-DskipTests" release:prepare release:perform`
+
+Run docker to build jni:
+
+`docker build -t libpni:latest .`
+
+`docker run -it -v `pwd`:/src libpni:latest /bin/bash`
